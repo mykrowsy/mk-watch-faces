@@ -192,6 +192,54 @@
     "sha": "3e6056db1e82c1c1a50ccf21cd6d3f842d49f70e9ca73f492341298fee28a66e",
     "size": 73055
    }
+  },
+  {
+   "id": "fusionsplicer",
+   "name": "MK Fusion Splicer",
+   "about": "Two fibers line up all minute, then the arc fires and joins them.",
+   "tip": "Two looks: on the watch, press and hold the face, then tap the pencil.",
+   "ver": 11,
+   "src": "e0deee27a626042b37988ad3d1e6cc12eb8beebce9d7364f269b2ea6060cd556",
+   "token": "5PedDcvz24cscZpaY+9cFRNFXEFyOabmpRmVEvK5rKY=:MS4wLjA=",
+   "send": {
+    "path": "files/fusionsplicer-11.apk",
+    "sha": "10e2053492769d413406fcf90f4cde883651d66d2c6f9fbbb1100c19f718577d",
+    "size": 1060306
+   },
+   "keep": {
+    "path": "files/keep_fusionsplicer-11.apk",
+    "sha": "fd2a001abcb626766127fe7a5a8acbdfb93b334b0787bc3f662fc097bbaecabf",
+    "size": 1060308
+   },
+   "pic": {
+    "path": "pics/fusionsplicer-11.jpg",
+    "sha": "67801a462c9aaa3d83348ae81e724929ae73a7caa00f15aeeb4d7dce007abb74",
+    "size": 30300
+   }
+  },
+  {
+   "id": "tapeclock",
+   "name": "MK Tape Clock",
+   "about": "A teletype prints the time and punches the seconds on paper tape.",
+   "tip": "",
+   "ver": 11,
+   "src": "25d7cc4220c8fa75fab17f8728b3254d589a7ca2c16511e86e96feb9d404e4fc",
+   "token": "Qt5qXG8WyOZh/ndCigKCmoO1hkjhHvQhq+iH2S/9afI=:MS4wLjA=",
+   "send": {
+    "path": "files/tapeclock-11.apk",
+    "sha": "567a5313578363fa5878bc48abb2d1718ed3179a9cecf019949562658bba13b9",
+    "size": 1109288
+   },
+   "keep": {
+    "path": "files/keep_tapeclock-11.apk",
+    "sha": "aca8222558036304a692dd7ce17d9913459eb2eec247a76aae3174b91d2cedd0",
+    "size": 1109290
+   },
+   "pic": {
+    "path": "pics/tapeclock-11.jpg",
+    "sha": "125043251061a00e364545b6797709bd6d4896591f0b4ba55300bbd392e10195",
+    "size": 54261
+   }
   }
  ]
 }
