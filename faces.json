@@ -198,23 +198,23 @@
    "name": "MK Matrix",
    "about": "The falling code forms the time.",
    "tip": "Two styles: on the watch, press and hold the face, then tap the pencil.",
-   "ver": 11,
-   "src": "e25afa6b6df84ec365c73fb699a70694534b00f224661c65be95df46e951c0bd",
-   "token": "iWNrsY6Bgu9NYUvwzKhvn8QMePbssSIwyCfpA9Am0jI=:MS4wLjA=",
+   "ver": 12,
+   "src": "0b7174f5ca80054c7ad3783f6f9373e7184832c74a0c257f8b36284d7950cdd6",
+   "token": "y6Fbt1btoL6YKwmu6WKPluVJdAQovhKOkE6hPU3FyHc=:MS4wLjA=",
    "send": {
-    "path": "files/matrix-11.apk",
-    "sha": "1c1b80e2d91b92c3669dd927ef5ba332817225040ac4ed615f413ae262134df1",
-    "size": 4094484
+    "path": "files/matrix-12.apk",
+    "sha": "dea9a8b7bd2be2f1a7c45b476eadaa95667dd236c490dd334ee4cef59735d60e",
+    "size": 4098580
    },
    "keep": {
-    "path": "files/keep_matrix-11.apk",
-    "sha": "85f20742ea51ab79625c1e8f1e49a67c1961f14e067f626ca999ec07de12198f",
-    "size": 4094486
+    "path": "files/keep_matrix-12.apk",
+    "sha": "fc7230f6e6ef84dea393c01e9decb4af8b59b4f30f021be0f70dfc91c6deb891",
+    "size": 4098582
    },
    "pic": {
-    "path": "pics/matrix-11.jpg",
-    "sha": "3e6056db1e82c1c1a50ccf21cd6d3f842d49f70e9ca73f492341298fee28a66e",
-    "size": 73055
+    "path": "pics/matrix-12.jpg",
+    "sha": "1d6ed1dbd36dff14b0842f59e52a04fb2768b675432039f09a05089d117c7626",
+    "size": 66632
    }
   },
   {
@@ -222,23 +222,23 @@
    "name": "MK Fusion Splicer",
    "about": "Two fibers line up all minute, then the arc fires and joins them.",
    "tip": "Two looks: on the watch, press and hold the face, then tap the pencil.",
-   "ver": 11,
-   "src": "e0deee27a626042b37988ad3d1e6cc12eb8beebce9d7364f269b2ea6060cd556",
-   "token": "5PedDcvz24cscZpaY+9cFRNFXEFyOabmpRmVEvK5rKY=:MS4wLjA=",
+   "ver": 12,
+   "src": "f288d83b1a79b36f05418ca467fe29c1d8021c7ccab51a96e073b2f40a53a6d5",
+   "token": "27hJO0MKKh19Oa0bJBu8ZtnGODL85hbJpYnczXlzPhc=:MS4wLjA=",
    "send": {
-    "path": "files/fusionsplicer-11.apk",
-    "sha": "10e2053492769d413406fcf90f4cde883651d66d2c6f9fbbb1100c19f718577d",
-    "size": 1060306
+    "path": "files/fusionsplicer-12.apk",
+    "sha": "d99f7bc604b5f16066f88aeb1f5cd0103e325aef0071c9f6750194a965be494b",
+    "size": 1019346
    },
    "keep": {
-    "path": "files/keep_fusionsplicer-11.apk",
-    "sha": "fd2a001abcb626766127fe7a5a8acbdfb93b334b0787bc3f662fc097bbaecabf",
-    "size": 1060308
+    "path": "files/keep_fusionsplicer-12.apk",
+    "sha": "33f78e515f34aae61bec3b41b5668a1391ceb33646845f271500e566f0b297f1",
+    "size": 1019348
    },
    "pic": {
-    "path": "pics/fusionsplicer-11.jpg",
-    "sha": "67801a462c9aaa3d83348ae81e724929ae73a7caa00f15aeeb4d7dce007abb74",
-    "size": 30300
+    "path": "pics/fusionsplicer-12.jpg",
+    "sha": "dbe90b20893f47b733ce7a6f43692678b9729822bd17196df5bd20ef693a1642",
+    "size": 29161
    }
   },
   {
@@ -246,23 +246,23 @@
    "name": "MK Tape Clock",
    "about": "A teletype prints the time and punches the seconds on paper tape.",
    "tip": "",
-   "ver": 11,
-   "src": "25d7cc4220c8fa75fab17f8728b3254d589a7ca2c16511e86e96feb9d404e4fc",
-   "token": "Qt5qXG8WyOZh/ndCigKCmoO1hkjhHvQhq+iH2S/9afI=:MS4wLjA=",
+   "ver": 12,
+   "src": "ddf2c9db6fe9086df8a1c65100b820838c96b5ff431c517b1c827ef25a83c663",
+   "token": "Ke9ezrfclP3T6Kb8XAPiYyHtHgUpyHpNvpzyxk9WmKY=:MS4wLjA=",
    "send": {
-    "path": "files/tapeclock-11.apk",
-    "sha": "567a5313578363fa5878bc48abb2d1718ed3179a9cecf019949562658bba13b9",
-    "size": 1109288
+    "path": "files/tapeclock-12.apk",
+    "sha": "40d58e1838f130a0594f097750a3153dda7fc18bd80a01ccaece01a4af397015",
+    "size": 1105343
    },
    "keep": {
-    "path": "files/keep_tapeclock-11.apk",
-    "sha": "aca8222558036304a692dd7ce17d9913459eb2eec247a76aae3174b91d2cedd0",
-    "size": 1109290
+    "path": "files/keep_tapeclock-12.apk",
+    "sha": "4e0b3f0c1f0a6f9d3a0dc4bea811a89f72f7e3c85b23b4366baf08ceb2a5f272",
+    "size": 1105345
    },
    "pic": {
-    "path": "pics/tapeclock-11.jpg",
-    "sha": "125043251061a00e364545b6797709bd6d4896591f0b4ba55300bbd392e10195",
-    "size": 54261
+    "path": "pics/tapeclock-12.jpg",
+    "sha": "4e38932d40ac0af54d584c85703b953d6afc5329f444a01d6d8f7a4a86c4f86f",
+    "size": 51655
    }
   },
   {
@@ -270,23 +270,23 @@
    "name": "MK Altimeter",
    "about": "A cockpit gauge with rolling number drums and a glowing seconds needle.",
    "tip": "Three needle colors: on the watch, press and hold the face, then tap the pencil.",
-   "ver": 11,
-   "src": "37e9b87c88dcc2ef69fcd2ed030dff9789080d9156337e1509ade24b86382ebf",
-   "token": "o9JC7ZP/6NruXrjxyDj7HjbrSE3PJh0TQJkHYJIfcA0=:MS4wLjA=",
+   "ver": 12,
+   "src": "9989b1b0ba888c1ea0cc32361c7ddb744c0e13b680bbeae0267f72f358a7d666",
+   "token": "utnsjCiMUvaNVK2QI4ZHzLoW04+ZksZo/dgwYo5Q4Ko=:MS4wLjA=",
    "send": {
-    "path": "files/altimeter-11.apk",
-    "sha": "a038e191d45e64f5d5d0bfe202f0e1c78653fe8831b7c8c28bb5be66e3f1c28a",
-    "size": 1444052
+    "path": "files/altimeter-12.apk",
+    "sha": "0a81801b48f4e7d6005e49b49ca1e05df012c2bfb8b26ad3d35bd428723f76dd",
+    "size": 1435860
    },
    "keep": {
-    "path": "files/keep_altimeter-11.apk",
-    "sha": "0e88c2db317aee45b15eb4e9efc79925c8562b0271ce36401af2b178e673b67e",
-    "size": 1444054
+    "path": "files/keep_altimeter-12.apk",
+    "sha": "e06091d8f6d1663a62d0f9b277a3a8c21ede2a636bee90a197df039d698b7cf7",
+    "size": 1435862
    },
    "pic": {
-    "path": "pics/altimeter-11.jpg",
-    "sha": "f31c908c2fc6023045d32846bbf7c38c654c816bcc0d53f6f945a057d7656636",
-    "size": 45162
+    "path": "pics/altimeter-12.jpg",
+    "sha": "e7bf3de5a8147ddfd685e312d31a4b53df9b03c0f4561d298608c6602c9aff66",
+    "size": 44791
    }
   },
   {
@@ -294,23 +294,23 @@
    "name": "MK Magic Eye Radio",
    "about": "An old tube radio whose green eye closes as the minute fills.",
    "tip": "",
-   "ver": 11,
-   "src": "affdc3d1502a27e70c458d14334b2d09a330ce81aa901526ae4ab856af1989d7",
-   "token": "/bAJHThynPOUydWRimNtVXfrARoToul/VreLvooGWKM=:MS4wLjA=",
+   "ver": 12,
+   "src": "c76754d88ce9d2d78b0a0e277ac70bdc65b7b5cfe0eb94042856dec090b6047f",
+   "token": "JUKHDHANv2AynJEfLAgsGqAm+uumrGH3Fx97NaUpN3U=:MS4wLjA=",
    "send": {
-    "path": "files/magiceye-11.apk",
-    "sha": "7d70f70af12f33f0a284d27f4d8394edc5bdfe012f4850c4137497a99b19fde3",
-    "size": 1129386
+    "path": "files/magiceye-12.apk",
+    "sha": "72ee540a5820bb7750ca3823a563884926079862a48a5160766b1c205374b2d9",
+    "size": 1133482
    },
    "keep": {
-    "path": "files/keep_magiceye-11.apk",
-    "sha": "a50138f86f8a679a8ad5013fbbc5b5d11031146542eb7d3091faf144b5a42f70",
-    "size": 1129388
+    "path": "files/keep_magiceye-12.apk",
+    "sha": "7e4cb8a0925a2b4e669f4a5f1b0bce583e0038a1a08bead4e2c81cf00ec5ea26",
+    "size": 1133484
    },
    "pic": {
-    "path": "pics/magiceye-11.jpg",
-    "sha": "591da289a59c9807affb469ddc032a07cafff3b63e9058e9baa0b2f1bebe1068",
-    "size": 55815
+    "path": "pics/magiceye-12.jpg",
+    "sha": "1dcba062f06aafed8fffdc4d284b785b96ca168f8da13d933c2a632c59573fec",
+    "size": 55833
    }
   },
   {
@@ -318,23 +318,47 @@
    "name": "MK Build Plate",
    "about": "A 3D printer that prints each new digit, and the whole clock on the hour.",
    "tip": "Four filament colors: on the watch, press and hold the face, then tap the pencil.",
-   "ver": 11,
-   "src": "c853846188b5658a9c9c6bd85d9fdb030cd168d14d82e3374c5942084cb24896",
-   "token": "/tXWViy+wkZzO2oEEZjph4nCwx4gFvorH7j10f3aHJU=:MS4wLjA=",
+   "ver": 12,
+   "src": "41603838c025d6ed6edd3ab0c41d34f4c50d36425cae46bbb0fe79640a1db5bf",
+   "token": "TQr6VqlqYpqKNgoXXWPb3Madwat6SOyW423km57xLi4=:MS4wLjA=",
    "send": {
-    "path": "files/buildplate-11.apk",
-    "sha": "661e0be08449a59d00dccda3b41096901988b19e7e5241650b283802ceaa5c78",
-    "size": 3796505
+    "path": "files/buildplate-12.apk",
+    "sha": "43ccb08a7a025e9d1b97a7994a4bdf586bdca13f5cbc706b44a2e7c267e89e42",
+    "size": 3792409
    },
    "keep": {
-    "path": "files/keep_buildplate-11.apk",
-    "sha": "4e1009c04cd63cdfe8be1834f51c17a0f47eecad84e8d51679a9d12cc51c8a45",
-    "size": 3796507
+    "path": "files/keep_buildplate-12.apk",
+    "sha": "f127fdda843381ba0ac7bd3e47f1e857a11d779e573baae058bcd3f666a6f13e",
+    "size": 3792411
    },
    "pic": {
-    "path": "pics/buildplate-11.jpg",
-    "sha": "f0b620fc17f649dd73dfb20213923c3eb98160c489e8c8a423121d419e9d233a",
-    "size": 63416
+    "path": "pics/buildplate-12.jpg",
+    "sha": "df8c859c6580a6696157dbcef629aa25472406a6697e85b5b93cc3cfcbe9fcb9",
+    "size": 63410
+   }
+  },
+  {
+   "id": "topo",
+   "name": "MK Topo Compass",
+   "about": "A layered trail map that shifts as you tilt your wrist, with a marker for where the sun is.",
+   "tip": "Tap the face for the live compass (update the helper on the watch first). Summer and Winter maps: press and hold the face, then tap the pencil.",
+   "ver": 11,
+   "src": "1c32e15a23aaabb32513b25e67f10eea4eaf9760e2ca4a9f084c76263aa24e66",
+   "token": "G6138UyfayndaH7oQqgrb8K7X/jsrlFfRX+tFOqnsD4=:MS4wLjA=",
+   "send": {
+    "path": "files/topo-11.apk",
+    "sha": "37009378c530925d0f90950f01f7cc8407f70149256334aa14302f8bf9fefd87",
+    "size": 5558200
+   },
+   "keep": {
+    "path": "files/keep_topo-11.apk",
+    "sha": "1e9c17f1b62dd4b539586553c947f3a6767a95f5863657f54b7c75d57adfb919",
+    "size": 5558202
+   },
+   "pic": {
+    "path": "pics/topo-11.jpg",
+    "sha": "22a6a66b2ef2e4b9b75ee1d8df9129be82a52f61f39027a4f0cb60e18af68993",
+    "size": 56581
    }
   }
  ]
