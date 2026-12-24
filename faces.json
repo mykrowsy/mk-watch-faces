@@ -1,0 +1,173 @@
+{
+ "format": 1,
+ "faces": [
+  {
+   "id": "nixiecomet",
+   "name": "MK Nixie Comet",
+   "about": "Real glass tubes, a comet around the rim and sparks every five seconds.",
+   "tip": "Four colors: on the watch, press and hold the face, then tap the pencil.",
+   "ver": 11,
+   "src": "ae4d3481b44a013c5b7077df71b6c70c66af4e7d2e906ae72c30b3b1cb77d8c1",
+   "token": "6+G3KIB+gtfjPdg53jNoX7qGj3x9FDXhspmwS/0BXeo=:MS4wLjA=",
+   "send": {
+    "path": "files/nixiecomet-11.apk",
+    "sha": "82f2a5260419187a7f822dd1e2a2cdd7c946955c0970b86a8fc13b5ee6b21d1b",
+    "size": 8346505
+   },
+   "keep": {
+    "path": "files/keep_nixiecomet-11.apk",
+    "sha": "b17d3dbd2cd8309f3bab11bbf5b087559eecee6d355f915fed2fe44f861ac273",
+    "size": 8346507
+   },
+   "pic": {
+    "path": "pics/nixiecomet-11.jpg",
+    "sha": "f73b5a2ec88dbcdb02fa5239cfa37d913f43d3c4d45f1feafff61ea3fb0f6301",
+    "size": 56086
+   }
+  },
+  {
+   "id": "nixie",
+   "name": "MK Nixie",
+   "about": "Glowing tubes on wood and brass, with a ring of lamps for the seconds.",
+   "tip": "",
+   "ver": 11,
+   "src": "d073eb6c79b5f5233cb903cc751bbf49d85d0d1fc1bd7c02db45c199e8cee852",
+   "token": "Dg4G2XrbNGNALwjrBFTugoIWYK5aJV8JyLyP8rLSFck=:MS4wLjA=",
+   "send": {
+    "path": "files/nixie-11.apk",
+    "sha": "10c054c3f07670906867a7f10c427cbeba15a8715cff028175e46012d0317aef",
+    "size": 1391097
+   },
+   "keep": {
+    "path": "files/keep_nixie-11.apk",
+    "sha": "9b8a07cac564fed0f5af01f2d28afb2f78fc6d097e0ab5e04102517b9740cb09",
+    "size": 1391099
+   },
+   "pic": {
+    "path": "pics/nixie-11.jpg",
+    "sha": "6f14f1af3de6844ace7c21313f2d2699354dd3f49d7b0663962cff2e0418883b",
+    "size": 53797
+   }
+  },
+  {
+   "id": "nixiepcb",
+   "name": "MK Nixie PCB",
+   "about": "Real glass tubes on a black circuit board.",
+   "tip": "",
+   "ver": 11,
+   "src": "5a9804bfd72139a55ee25a59210233c142fd135c2dbedb367951006007d73b72",
+   "token": "f8Vn4AN4bHscdhelwUKl+xVM1nTzXSzdLxL9AGknr6Q=:MS4wLjA=",
+   "send": {
+    "path": "files/nixiepcb-11.apk",
+    "sha": "8be7d63000957a83c367c7f9558f9ef7ff8358541f6d8ffe13a0eebda8104111",
+    "size": 1366370
+   },
+   "keep": {
+    "path": "files/keep_nixiepcb-11.apk",
+    "sha": "4e9d87fe145af131f2c835a5cbc5813138228445f6598969678c9f14c193163e",
+    "size": 1366372
+   },
+   "pic": {
+    "path": "pics/nixiepcb-11.jpg",
+    "sha": "855d300d13891ed501c3899092cb42a175252afe0154167ca17ffd7e571439c8",
+    "size": 54110
+   }
+  },
+  {
+   "id": "splitflap",
+   "name": "MK Split-Flap",
+   "about": "Flip tiles like an old airport board.",
+   "tip": "",
+   "ver": 11,
+   "src": "e84622bf3526e30163c245a41e68f8b43a9f1b13b0bf3d7dec07dd864e673e7d",
+   "token": "VMVXtc5dXkIr5prwp8kdyo51+tAClveEzCeHoHN5c4k=:MS4wLjA=",
+   "send": {
+    "path": "files/splitflap-11.apk",
+    "sha": "56c521c10bbc53a4fb944ed083add6f067a38ad2d504ddfbf521d69468c8960b",
+    "size": 145685
+   },
+   "keep": {
+    "path": "files/keep_splitflap-11.apk",
+    "sha": "33a72a7c8c15e3c4867e2ffbe955f22e20ae9fda35022a0da3236cbae77d85e9",
+    "size": 145687
+   },
+   "pic": {
+    "path": "pics/splitflap-11.jpg",
+    "sha": "4c1d495bd6e42b02dc339d8a037c5955cde9655eee0ce01f0d63c0236cd27209",
+    "size": 25896
+   }
+  },
+  {
+   "id": "avionics",
+   "name": "MK Avionics",
+   "about": "A green radar scope with a sweeping beam.",
+   "tip": "",
+   "ver": 11,
+   "src": "1b2b7e6f54acfc36853dab67108ca4726d5c75447ec4aaf4db60388fb6343965",
+   "token": "lqM58JaCyTBcFLBv5JClbDnXez/YXIZ7Z1BWIb+Ou5E=:MS4wLjA=",
+   "send": {
+    "path": "files/avionics-11.apk",
+    "sha": "ad26d1a98fb4840393577196bf1a91d2fbe3e8d7194bb390b71856f199b5e69f",
+    "size": 131924
+   },
+   "keep": {
+    "path": "files/keep_avionics-11.apk",
+    "sha": "e06cb87737731bb9a65010d63e5d30806f3f65ffced1a82b5ad290414be7a6fa",
+    "size": 131926
+   },
+   "pic": {
+    "path": "pics/avionics-11.jpg",
+    "sha": "495eee5bfc5bf3e8f98b6cee4b8a975b085a8abf254c375e646e4ae2088f0996",
+    "size": 32134
+   }
+  },
+  {
+   "id": "retroled",
+   "name": "MK Retro LED",
+   "about": "Glowing red digits like a 1970s LED watch, with spots for your own info.",
+   "tip": "Five colors and more: on the watch, press and hold the face, then tap the pencil.",
+   "ver": 11,
+   "src": "2fc9190d418ef27d63da8b5dcffa6b7c2e0c833a0377c11064d5a338c3a2f1b3",
+   "token": "h2DdXmY2nRDr86hblrVsa3QiS3/57YXB+AzWl79h5QY=:MS4wLjA=",
+   "send": {
+    "path": "files/retroled-11.apk",
+    "sha": "9ca10c359f3bbb56f581fa742e91e2d725b7f994b904c4b77a9f22abae724459",
+    "size": 1201959
+   },
+   "keep": {
+    "path": "files/keep_retroled-11.apk",
+    "sha": "99c2d063a06cfa14a331da701ebf9d94e471aa03af81b112a625fa5248c82420",
+    "size": 1201961
+   },
+   "pic": {
+    "path": "pics/retroled-11.jpg",
+    "sha": "4d0317714e1f88e93e3a17d44d260003a9aaf531657bf5b31001ab87d06532bd",
+    "size": 40879
+   }
+  },
+  {
+   "id": "matrix",
+   "name": "MK Matrix",
+   "about": "The falling code forms the time.",
+   "tip": "Two styles: on the watch, press and hold the face, then tap the pencil.",
+   "ver": 11,
+   "src": "e25afa6b6df84ec365c73fb699a70694534b00f224661c65be95df46e951c0bd",
+   "token": "iWNrsY6Bgu9NYUvwzKhvn8QMePbssSIwyCfpA9Am0jI=:MS4wLjA=",
+   "send": {
+    "path": "files/matrix-11.apk",
+    "sha": "1c1b80e2d91b92c3669dd927ef5ba332817225040ac4ed615f413ae262134df1",
+    "size": 4094484
+   },
+   "keep": {
+    "path": "files/keep_matrix-11.apk",
+    "sha": "85f20742ea51ab79625c1e8f1e49a67c1961f14e067f626ca999ec07de12198f",
+    "size": 4094486
+   },
+   "pic": {
+    "path": "pics/matrix-11.jpg",
+    "sha": "3e6056db1e82c1c1a50ccf21cd6d3f842d49f70e9ca73f492341298fee28a66e",
+    "size": 73055
+   }
+  }
+ ]
+}
