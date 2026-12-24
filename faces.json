@@ -146,6 +146,30 @@
    }
   },
   {
+   "id": "constellation",
+   "name": "MK Constellation",
+   "about": "The real northern sky turning around the North Star, tonight's moon and a shooting star for the seconds.",
+   "tip": "",
+   "ver": 11,
+   "src": "a01143b31f9e4c2bc9ef51c51a06060a7f81f1fc2ccdaf822f0098b474f1da5b",
+   "token": "FIZWGtq8u2SLPEbkRHVSolJh3nr1hVcZKwB6pvPfGTE=:MS4wLjA=",
+   "send": {
+    "path": "files/constellation-11.apk",
+    "sha": "8aac30a36d1bca80d6cf6fff65314a1bd376cfe998ce8447613c00e91242636a",
+    "size": 1418694
+   },
+   "keep": {
+    "path": "files/keep_constellation-11.apk",
+    "sha": "450908e470b1b5b95d00992a8447a77f860c29a4c8b1f9b3e78d36c8b2b40216",
+    "size": 1418696
+   },
+   "pic": {
+    "path": "pics/constellation-11.jpg",
+    "sha": "144b9eb313c61949c7dd03174e03b98427214e0efc207eb924b02cc1522c86df",
+    "size": 40163
+   }
+  },
+  {
    "id": "matrix",
    "name": "MK Matrix",
    "about": "The falling code forms the time.",

@@ -10,6 +10,7 @@ Watch faces by MK Labs for the Pixel Watch 3. The MK Watch app reads its list fr
 | <img src="pics/splitflap-11.jpg" width="140"> | **MK Split-Flap**<br>Flip tiles like an old airport board. |
 | <img src="pics/avionics-11.jpg" width="140"> | **MK Avionics**<br>A green radar scope with a sweeping beam. |
 | <img src="pics/retroled-11.jpg" width="140"> | **MK Retro LED**<br>Glowing red digits like a 1970s LED watch, with spots for your own info. |
+| <img src="pics/constellation-11.jpg" width="140"> | **MK Constellation**<br>The real northern sky turning around the North Star, tonight's moon and a shooting star for the seconds. |
 | <img src="pics/matrix-11.jpg" width="140"> | **MK Matrix**<br>The falling code forms the time. |
 
 These files are made by `native/mkwatch/publish.py` in the MK Labs project. Don't edit them by hand.
