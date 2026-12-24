@@ -240,6 +240,78 @@
     "sha": "125043251061a00e364545b6797709bd6d4896591f0b4ba55300bbd392e10195",
     "size": 54261
    }
+  },
+  {
+   "id": "altimeter",
+   "name": "MK Altimeter",
+   "about": "A cockpit gauge with rolling number drums and a glowing seconds needle.",
+   "tip": "Three needle colors: on the watch, press and hold the face, then tap the pencil.",
+   "ver": 11,
+   "src": "37e9b87c88dcc2ef69fcd2ed030dff9789080d9156337e1509ade24b86382ebf",
+   "token": "o9JC7ZP/6NruXrjxyDj7HjbrSE3PJh0TQJkHYJIfcA0=:MS4wLjA=",
+   "send": {
+    "path": "files/altimeter-11.apk",
+    "sha": "a038e191d45e64f5d5d0bfe202f0e1c78653fe8831b7c8c28bb5be66e3f1c28a",
+    "size": 1444052
+   },
+   "keep": {
+    "path": "files/keep_altimeter-11.apk",
+    "sha": "0e88c2db317aee45b15eb4e9efc79925c8562b0271ce36401af2b178e673b67e",
+    "size": 1444054
+   },
+   "pic": {
+    "path": "pics/altimeter-11.jpg",
+    "sha": "f31c908c2fc6023045d32846bbf7c38c654c816bcc0d53f6f945a057d7656636",
+    "size": 45162
+   }
+  },
+  {
+   "id": "magiceye",
+   "name": "MK Magic Eye Radio",
+   "about": "An old tube radio whose green eye closes as the minute fills.",
+   "tip": "",
+   "ver": 11,
+   "src": "affdc3d1502a27e70c458d14334b2d09a330ce81aa901526ae4ab856af1989d7",
+   "token": "/bAJHThynPOUydWRimNtVXfrARoToul/VreLvooGWKM=:MS4wLjA=",
+   "send": {
+    "path": "files/magiceye-11.apk",
+    "sha": "7d70f70af12f33f0a284d27f4d8394edc5bdfe012f4850c4137497a99b19fde3",
+    "size": 1129386
+   },
+   "keep": {
+    "path": "files/keep_magiceye-11.apk",
+    "sha": "a50138f86f8a679a8ad5013fbbc5b5d11031146542eb7d3091faf144b5a42f70",
+    "size": 1129388
+   },
+   "pic": {
+    "path": "pics/magiceye-11.jpg",
+    "sha": "591da289a59c9807affb469ddc032a07cafff3b63e9058e9baa0b2f1bebe1068",
+    "size": 55815
+   }
+  },
+  {
+   "id": "buildplate",
+   "name": "MK Build Plate",
+   "about": "A 3D printer that prints each new digit, and the whole clock on the hour.",
+   "tip": "Four filament colors: on the watch, press and hold the face, then tap the pencil.",
+   "ver": 11,
+   "src": "c853846188b5658a9c9c6bd85d9fdb030cd168d14d82e3374c5942084cb24896",
+   "token": "/tXWViy+wkZzO2oEEZjph4nCwx4gFvorH7j10f3aHJU=:MS4wLjA=",
+   "send": {
+    "path": "files/buildplate-11.apk",
+    "sha": "661e0be08449a59d00dccda3b41096901988b19e7e5241650b283802ceaa5c78",
+    "size": 3796505
+   },
+   "keep": {
+    "path": "files/keep_buildplate-11.apk",
+    "sha": "4e1009c04cd63cdfe8be1834f51c17a0f47eecad84e8d51679a9d12cc51c8a45",
+    "size": 3796507
+   },
+   "pic": {
+    "path": "pics/buildplate-11.jpg",
+    "sha": "f0b620fc17f649dd73dfb20213923c3eb98160c489e8c8a423121d419e9d233a",
+    "size": 63416
+   }
   }
  ]
 }
