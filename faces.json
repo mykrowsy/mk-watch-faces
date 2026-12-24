@@ -2,6 +2,30 @@
  "format": 1,
  "faces": [
   {
+   "id": "nixieblack",
+   "name": "MK Nixie Black",
+   "about": "Glowing tubes on a matte black circuit board, with sparks every five seconds.",
+   "tip": "Drawn or glass tubes, four colors, and boxes you can change or remove: on the watch, press and hold the face, then tap the pencil.",
+   "ver": 11,
+   "src": "3cd530868db6763022eccec5c58542663671dc900c536262efb0b1d0eb34982d",
+   "token": "HXhbhDpmDNQYOsxVyF94Q5eDPcwFh+hK04QAfzAzz6I=:MS4wLjA=",
+   "send": {
+    "path": "files/nixieblack-11.apk",
+    "sha": "f1c691ebca7b66b036d17f205ffbfc4960dab00ab5c87fc6662605258b6472fb",
+    "size": 7855618
+   },
+   "keep": {
+    "path": "files/keep_nixieblack-11.apk",
+    "sha": "a884c1be4d6068073273d19da665f012f0d977c4e265c6013d566d5ebd2a53c1",
+    "size": 7855620
+   },
+   "pic": {
+    "path": "pics/nixieblack-11.jpg",
+    "sha": "a4fc6913983ff085ed289047fd22de780678bd5c5a32bd8d9efcfaa7edfcb824",
+    "size": 54184
+   }
+  },
+  {
    "id": "nixiecomet",
    "name": "MK Nixie Comet",
    "about": "Real glass tubes, a comet around the rim and sparks every five seconds.",

@@ -4,6 +4,7 @@ Watch faces by MK Labs for the Pixel Watch 3. The MK Watch app reads its list fr
 
 | | |
 |---|---|
+| <img src="pics/nixieblack-11.jpg" width="140"> | **MK Nixie Black**<br>Glowing tubes on a matte black circuit board, with sparks every five seconds. |
 | <img src="pics/nixiecomet-11.jpg" width="140"> | **MK Nixie Comet**<br>Real glass tubes, a comet around the rim and sparks every five seconds. |
 | <img src="pics/nixie-11.jpg" width="140"> | **MK Nixie**<br>Glowing tubes on wood and brass, with a ring of lamps for the seconds. |
 | <img src="pics/nixiepcb-11.jpg" width="140"> | **MK Nixie PCB**<br>Real glass tubes on a black circuit board. |
