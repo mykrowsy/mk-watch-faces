@@ -150,23 +150,23 @@
    "name": "MK Constellation",
    "about": "The real northern sky turning around the North Star, tonight's moon and a shooting star for the seconds.",
    "tip": "",
-   "ver": 11,
-   "src": "a01143b31f9e4c2bc9ef51c51a06060a7f81f1fc2ccdaf822f0098b474f1da5b",
-   "token": "FIZWGtq8u2SLPEbkRHVSolJh3nr1hVcZKwB6pvPfGTE=:MS4wLjA=",
+   "ver": 12,
+   "src": "93ad1aba5b9c0169504721ab75696340a4538334b5d03fb8870e541b96739b2d",
+   "token": "mrL8iyps8Te97/HVwOKh/lmalCZWVeXXTF5ji673Eq0=:MS4wLjA=",
    "send": {
-    "path": "files/constellation-11.apk",
-    "sha": "8aac30a36d1bca80d6cf6fff65314a1bd376cfe998ce8447613c00e91242636a",
-    "size": 1418694
+    "path": "files/constellation-12.apk",
+    "sha": "a317f83b5af6e4de169fd825c4c2268eae7a4dee048d29d4695348359842c692",
+    "size": 1457694
    },
    "keep": {
-    "path": "files/keep_constellation-11.apk",
-    "sha": "450908e470b1b5b95d00992a8447a77f860c29a4c8b1f9b3e78d36c8b2b40216",
-    "size": 1418696
+    "path": "files/keep_constellation-12.apk",
+    "sha": "15a8bdb5a6101dcc4815016e0c6d008af0ae70bb9a69bbc928f0f52886ef1471",
+    "size": 1457696
    },
    "pic": {
-    "path": "pics/constellation-11.jpg",
-    "sha": "144b9eb313c61949c7dd03174e03b98427214e0efc207eb924b02cc1522c86df",
-    "size": 40163
+    "path": "pics/constellation-12.jpg",
+    "sha": "4539e9311b2b26bb82e0af5e8619ad440c072ac807143c44971f1c0f0e2527f5",
+    "size": 40200
    }
   },
   {
